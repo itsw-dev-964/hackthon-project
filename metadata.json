@@ -1,0 +1,6 @@
+{
+  "name": "بيتي الذكي",
+  "description": "محاكي ميزانية الأسرة الذكي: منزل تفاعلي بالذكاء الاصطناعي لتتبع المصروفات، التوقعات، واتخاذ القرارات المالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

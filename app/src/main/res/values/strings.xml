@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">بيتي الذكي</string>
+    <string name="app_subtitle">محاكي ميزانية الأسرة الذكي</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="nav_home">المنزل</string>
+    <string name="nav_transactions">المعاملات</string>
+    <string name="nav_forecasts">التوقعات</string>
+    <string name="nav_comparator">المقارن</string>
+
+    <!-- Top App Bar -->
+    <string name="month_label">الشهر %1$d</string>
+    <string name="available_balance_label">الرصيد المتاح</string>
+    <string name="health_score_label">الصحة المالية</string>
+    <string name="reset_demo_cd">إعادة ضبط العرض التجريبي</string>
+    <string name="reset_dialog_title">إعادة ضبط المحاكاة؟</string>
+    <string name="reset_dialog_body">سيتم مسح جميع التعديلات والعودة إلى البيانات التجريبية الافتراضية للأسرة.</string>
+    <string name="confirm_reset">إعادة ضبط</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Currency -->
+    <string name="currency_sar">ر.س</string>
+
+    <!-- Home Tab -->
+    <string name="virtual_home_title">خريطة المنزل التفاعلية</string>
+    <string name="virtual_home_subtitle">اضغط على أي غرفة لعرض المصروفات وتعديل سقف الإنفاق</string>
+    <string name="advance_month_btn">إنهاء الشهر والانتقال للشهر التالي</string>
+    <string name="trigger_challenge_btn">توليد تحدي طارئ بالذكاء الاصطناعي</string>
+    <string name="smart_insight_title">نصيحة الذكاء الاصطناعي</string>
+    <string name="status_safe">آمن</string>
+    <string name="status_warning">تحذير (&gt;80%)</string>
+    <string name="status_exceeded">تجاوز السقف!</string>
+
+    <!-- Room Bottom Sheet -->
+    <string name="room_cap_label">سقف الإنفاق الشهري</string>
+    <string name="save_cap_btn">حفظ سقف الإنفاق</string>
+    <string name="room_expenses_title">مصروفات الغرفة هذا الشهر</string>
+    <string name="no_room_expenses">لا توجد مصروفات مسجلة لهذه الغرفة في هذا الشهر.</string>
+
+    <!-- Transactions & Goals Tab -->
+    <string name="savings_goals_title">أهداف الادخار</string>
+    <string name="add_goal_btn">هدف جديد</string>
+    <string name="contribute_goal_btn">إيداع 250 ر.س</string>
+    <string name="transactions_title">سجل المعاملات الشهرية</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_expenses">مصروفات</string>
+    <string name="filter_income">دخل</string>
+    <string name="add_transaction_cd">إضافة معاملة جديدة</string>
+    <string name="add_transaction_title">معاملة مالية جديدة</string>
+    <string name="tx_title_hint">الوصف (مثال: تسوق بقالة)</string>
+    <string name="tx_amount_hint">المبلغ (ر.س)</string>
+    <string name="tx_type_expense">مصروف</string>
+    <string name="tx_type_income">دخل</string>
+    <string name="tx_recurring_label">تكرار شهري تلقائي</string>
+    <string name="save_btn">حفظ</string>
+    <string name="delete_cd">حذف</string>
+
+    <!-- Forecasts Tab -->
+    <string name="alert_center_title">مركز التنبيهات الذكي</string>
+    <string name="all_clear_alert">ممتاز! جميع الغرف ضمن الحدود الآمنة ولا يوجد عجز متوقع.</string>
+    <string name="forecast_chart_title">توقعات 6 أشهر القادمة</string>
+    <string name="forecast_chart_subtitle">تقدير الدخل والمصروفات والمدخرات التراكمية</string>
+    <string name="legend_income">الدخل</string>
+    <string name="legend_expenses">المصروفات</string>
+    <string name="legend_savings">المدخرات التراكمية</string>
+
+    <!-- Comparator Tab -->
+    <string name="comparator_title">مقارن القرارات المالية</string>
+    <string name="comparator_subtitle">اختبر أي قرار مالي مقابل ميزانية أسرتك الحالية بالذكاء الاصطناعي</string>
+    <string name="dilemma_hint">اكتب معضلتك المالية هنا...</string>
+    <string name="analyze_decision_btn">تحليل القرار بالذكاء الاصطناعي</string>
+    <string name="option_a_badge">الخيار أ</string>
+    <string name="option_b_badge">الخيار ب</string>
+    <string name="ai_verdict_title">الحكم النهائي للذكاء الاصطناعي</string>
+    <string name="adopt_option_a">اعتماد الخيار أ وتطبيقه</string>
+    <string name="adopt_option_b">اعتماد الخيار ب وتطبيقه</string>
+    <string name="monthly_impact_label">الأثر الشهري</string>
+    <string name="savings_delay_label">تأخير الادخار</string>
+    <string name="risk_level_label">مستوى المخاطرة</string>
+
+    <!-- Challenge Modal -->
+    <string name="challenge_modal_badge">تحدي منزلي جديد</string>
+    <string name="choose_strategy_hint">اختر استراتيجية التعامل المناسبة:</string>
+    <string name="use_offline_scenario">استخدام سيناريو محلي سريع</string>
+</resources>
